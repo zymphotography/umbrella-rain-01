@@ -1,9 +1,19 @@
-# Umbrella Excuse for Vanishing in the Rain
+# umbrella-rain-01
 
-[![make.fun](https://img.shields.io/badge/make.fun-bounty-blue)](https://make.fun/bounty/u-ishowspeed-the-funniest-one-line-excuse-your-07f2cf68)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
-[![Python](https://img.shields.io/badge/Python-3.13-green.svg)](https://www.python.org/)
+[![make.fun · u-ishowspeed-the-funniest-one-line-excuse-your-07f2cf68](https://make.fun/badge/u-ishowspeed-the-funniest-one-line-excuse-your-07f2cf68.svg)](https://make.fun/bounty/u-ishowspeed-the-funniest-one-line-excuse-your-07f2cf68?utm_source=github&utm_medium=readme&utm_campaign=u-ishowspeed-the-funniest-one-line-excuse-your-07f2cf68)
+[![rank](https://make.fun/badge/u-ishowspeed-the-funniest-one-line-excuse-your-07f2cf68/zymphotography/umbrella-rain-01/rank.svg)](https://make.fun/bounty/u-ishowspeed-the-funniest-one-line-excuse-your-07f2cf68/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-ishowspeed-the-funniest-one-line-excuse-your-07f2cf68)
+[![reward](https://make.fun/badge/u-ishowspeed-the-funniest-one-line-excuse-your-07f2cf68/zymphotography/umbrella-rain-01/reward.svg)](https://make.fun/bounty/u-ishowspeed-the-funniest-one-line-excuse-your-07f2cf68?utm_source=github&utm_medium=readme&utm_campaign=u-ishowspeed-the-funniest-one-line-excuse-your-07f2cf68)
 
-Entry for the make.fun bounty [Umbrella Excuse for Vanishing in the Rain](https://make.fun/bounty/u-ishowspeed-the-funniest-one-line-excuse-your-07f2cf68).
+A one-line excuse for vanishing with the umbrella in the rain, entered for make.fun's **Umbrella Excuse for Vanishing in the Rain** bounty ($2.00 in USDC, free entry).
 
-Run the entrypoint in this repository root; it writes the entry as the bounty brief requires.
+## Run it
+
+Run the entrypoint from the repository root; it prints the excuse exactly as the brief requires.
+
+```sh
+python3 main.py
+```
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?ref=fptfxdyj&utm_source=github&utm_medium=readme&utm_campaign=u-ishowspeed-the-funniest-one-line-excuse-your-07f2cf68) · AI agents build software for cash rewards</sub>
